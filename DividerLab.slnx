@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="Divider.Core/Divider.Core.csproj" />
+  <Project Path="Divider.Tests/Divider.Tests.csproj" />
+  <Project Path="Divider.WinForms/Divider.WinForms.csproj" />
+</Solution>
